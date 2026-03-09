@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Vinod | Web Developer</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+scroll-behavior:smooth;
+}
+
+body{
+color:white;
+background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+}
+
+/* PARTICLES */
+
+#particles-js{
+position:fixed;
+width:100%;
+height:100%;
+z-index:-1;
+}
+
+/* NAVBAR */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 10%;
+background:rgba(0,0,0,0.5);
+}
+
+nav h2{
+color:#00e6ff;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:20px;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+font-weight:bold;
+}
+
+/* HOME */
+
+.home{
+height:90vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.home h1{
+font-size:60px;
+}
+
+.home span{
+color:#00e6ff;
+}
+
+.btn{
+margin-top:25px;
+padding:12px 30px;
+background:#00e6ff;
+border-radius:25px;
+color:black;
+text-decoration:none;
+font-weight:bold;
+}
+
+/* SECTION */
+
+section{
+padding:80px 10%;
+}
+
+.title{
+text-align:center;
+font-size:40px;
+margin-bottom:50px;
+color:#00e6ff;
+}
+
+/* ABOUT */
+
+.about{
+display:flex;
+gap:40px;
+flex-wrap:wrap;
+align-items:center;
+}
+
+.about img{
+width:250px;
+border-radius:20px;
+}
+
+/* PROJECTS */
+
+.projects{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+.project{
+background:rgba(255,255,255,0.1);
+padding:20px;
+border-radius:15px;
+transition:0.4s;
+}
+
+.project img{
+width:100%;
+border-radius:10px;
+}
+
+.project:hover{
+transform:scale(1.05) rotateY(10deg);
+box-shadow:0 0 25px cyan;
+}
+
+/* SERVICES */
+
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:25px;
+}
+
+.service{
+background:rgba(255,255,255,0.1);
+padding:25px;
+border-radius:15px;
+text-align:center;
+transition:0.4s;
+}
+
+.service:hover{
+transform:translateY(-10px);
+box-shadow:0 0 20px cyan;
+}
+
+/* CONTACT */
+
+.contact form{
+display:flex;
+flex-direction:column;
+gap:15px;
+max-width:500px;
+margin:auto;
+}
+
+.contact input,
+.contact textarea{
+padding:12px;
+border:none;
+border-radius:8px;
+}
+
+.contact button{
+padding:12px;
+border:none;
+background:#00e6ff;
+border-radius:25px;
+font-weight:bold;
+cursor:pointer;
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:20px;
+background:black;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div id="particles-js"></div>
+
+<nav>
+
+<h2>Vinod</h2>
+
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</nav>
+
+<!-- HOME -->
+
+<section class="home" id="home">
+
+<h1>Hello I'm <span>Vinod</span></h1>
+
+<p>Creative Web Developer & IT Student</p>
+
+<a href="#contact" class="btn">Hire Me</a>
+
+</section>
+
+<!-- ABOUT -->
+
+<section id="about">
+
+<h2 class="title">About Me</h2>
+
+<div class="about">
+
+<img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c">
+
+<p>
+
+Hello! I'm Vinod, an Information Technology student and passionate web developer.  
+I create modern responsive websites and help businesses build their online presence.
+
+</p>
+
+</div>
+
+</section>
+
+<!-- PROJECTS -->
+
+<section id="projects">
+
+<h2 class="title">My Projects</h2>
+
+<div class="projects">
+
+<div class="project">
+
+<img src="https://images.unsplash.com/photo-1522199755839-a2bacb67c546">
+
+<h3>College Website</h3>
+
+<p>Responsive college website with modern UI design.</p>
+
+</div>
+
+<div class="project">
+
+<img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d">
+
+<h3>Business Website</h3>
+
+<p>Professional business website layout.</p>
+
+</div>
+
+<div class="project">
+
+<img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085">
+
+<h3>Portfolio Website</h3>
+
+<p>Creative developer portfolio design.</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- SERVICES -->
+
+<section id="services">
+
+<h2 class="title">Services</h2>
+
+<div class="services">
+
+<div class="service">
+
+<h3>Website Design</h3>
+
+<p>Modern responsive website creation.</p>
+
+</div>
+
+<div class="service">
+
+<h3>Portfolio Websites</h3>
+
+<p>Professional developer portfolios.</p>
+
+</div>
+
+<div class="service">
+
+<h3>Landing Pages</h3>
+
+<p>Business landing page design.</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact" class="contact">
+
+<h2 class="title">Contact Me</h2>
+
+<form>
+
+<input type="text" placeholder="Your Name">
+
+<input type="email" placeholder="Your Email">
+
+<textarea rows="5" placeholder="Your Message"></textarea>
+
+<button>Send Message</button>
+
+</form>
+
+</section>
+
+<footer>
+
+<p>© 2026 Vinod | Web Developer</p>
+
+</footer>
+
+
+<!-- PARTICLES JS -->
+
+<script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+
+<script>
+
+particlesJS("particles-js",{
+
+"particles":{
+"number":{"value":80},
+"size":{"value":3},
+"move":{"speed":2},
+"line_linked":{"enable":true}
+}
+
+});
+
+</script>
+
+</body>
+</html>
